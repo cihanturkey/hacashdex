@@ -1,8 +1,10 @@
 # HacashDEX
 
+![HacashDEX logo](hacashdex-logo.png)
+
 **Swap Hacash assets and manage liquidity on Hacash mainnet.**
 
-[Open HacashDEX](https://hacashdex.com/) · [Hacash Explorer](https://explorer.hacash.org/) · [Türkçe](README.tr.md)
+[Open HacashDEX](https://hacashdex.com/) · [Pool contracts](POOLS.md) · [Hacash Explorer](https://explorer.hacash.org/) · [Türkçe](README.tr.md)
 
 HacashDEX is a decentralized exchange for Hacash assets. Its markets use **hUSDT**, the native HIP-20 asset with serial **10000**, as the quote asset. Supported pools pair hUSDT with assets such as HAC, HACD, and HIP-20 tokens.
 

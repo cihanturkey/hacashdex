@@ -1,8 +1,10 @@
 # HacashDEX
 
+![HacashDEX logosu](hacashdex-logo.png)
+
 **Hacash ana ağında varlık takas et ve likidite pozisyonlarını yönet.**
 
-[HacashDEX’i aç](https://hacashdex.com/) · [Hacash Explorer](https://explorer.hacash.org/) · [English](README.md)
+[HacashDEX’i aç](https://hacashdex.com/) · [Havuz sözleşmeleri](POOLS.md) · [Hacash Explorer](https://explorer.hacash.org/) · [English](README.md)
 
 HacashDEX, Hacash varlıkları için merkeziyetsiz bir borsadır. Piyasalarda fiyatlar, **10000** seri numaralı native HIP-20 varlığı **hUSDT** cinsinden gösterilir. Desteklenen havuzlar hUSDT’yi HAC, HACD ve HIP-20 varlıklarıyla eşleştirir.
 
